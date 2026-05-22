@@ -25,7 +25,11 @@
                     </form>
                 }
 
-
+                <form asp-action="EditTask" method="post" style="display:inline; margin-left: 10px;">
+                    <input type="hidden" name="id" value="@task.Id" />
+                    <input type="text" name="newTitle" placeholder="تعديل" style="width:80px;" />
+                    <button type="submit">تعديل</button>
+                </form>
 
                 
             </li>
